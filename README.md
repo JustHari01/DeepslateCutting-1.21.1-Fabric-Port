@@ -14,6 +14,6 @@ Build with `./gradlew :fabric:build`. The remapped mod is in `fabric/build/libs`
 
 ## License and attribution
 
-The upstream project is licensed under LGPL-3.0-only. The original project, author and license are retained. See [LICENSE](LICENSE). This port is independent of the original project.
+The upstream project is licensed under LGPL-3.0-only. The original project, author and license are retained. See [LICENSE](LICENSE) and the incorporated [GPLv3 terms](COPYING). This port is independent of the original project.
 
 The port and its verification were developed with AI assistance.
