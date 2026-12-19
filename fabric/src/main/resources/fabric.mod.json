@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 1,
+  "id": "deepslatecutting",
+  "version": "${version}",
+  "name": "Deepslate Cutting (UNOFFICIAL)",
+  "description": "This mod allows you to use regular Deepslate in a stonecutter!",
+  "authors": [
+    "NoComment1105"
+  ],
+  "contact": {
+    "homepage": "https://nocomment1105.github.io",
+    "sources": "https://github.com/JustHari01/DeepslateCutting-1.21.1-Fabric-Port",
+    "issues": "https://github.com/JustHari01/DeepslateCutting-1.21.1-Fabric-Port/issues"
+  },
+  "custom": {
+    "modmenu": {
+      "links": {
+        "modmenu.modrinth": "https://modrinth.com/mod/deepslatecutting",
+        "modmenu.curseforge": "https://curseforge.com/minecraft/mc-mods/deepslatecutting",
+        "modmenu.discord": "https://discord.gg/28N2Eeq2tT",
+        "modmenu.patreon": "https://www.patreon.com/NoComment1105"
+      }
+    }
+  },
+  "license": "LGPL-3.0-only",
+  "icon": "assets/deepslatecutting/icon.png",
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      "io.github.nocomment1105.deepslatecutting.fabric.DeepslateCutting"
+    ],
+    "modmenu": [
+      "io.github.nocomment1105.deepslatecutting.fabric.DeepslateCuttingModMenu"
+    ]
+  },
+  "mixins": [],
+  "depends": {
+    "fabricloader": ">=0.16.1",
+    "fabric-api": "*",
+    "minecraft": "~1.21.1",
+    "architectury": ">=13.0.8",
+    "java": ">=21"
+  },
+  "recommends": {
+    "modmenu": "*"
+  }
+}
